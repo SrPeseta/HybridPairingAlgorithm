@@ -1,0 +1,27 @@
+# Large data files
+road_network.graphml
+*.graphml
+
+# Cache files
+cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# Large model files
+*.zip
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files larger than 50MB (add specific ones as needed)
+resultados/road_network.graphml
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
